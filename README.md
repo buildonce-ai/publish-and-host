@@ -42,6 +42,11 @@ details. Every page is checked before it goes online.
    your email address.
 2. Add the connector: `https://mcp.buildonce.ai`. In a plugin-aware client, install this repository
    as a plugin and the connector and the skill come together.
+   In Claude Code:
+
+   ```
+   /plugin install buildonce --marketplace buildonce-ai/publish-and-host
+   ```
 3. Ask for a page and say "publish it". The first time, your assistant asks you to sign in to Build
    Once and allow the connection.
 

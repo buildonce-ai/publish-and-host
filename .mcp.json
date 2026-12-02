@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "buildonce-ai-pages": {
+    "buildonce": {
       "type": "http",
       "url": "https://mcp.buildonce.ai"
     }
