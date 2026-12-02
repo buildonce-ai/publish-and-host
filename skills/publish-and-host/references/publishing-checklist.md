@@ -14,7 +14,7 @@ Build Once hosts the files exactly as sent. Nothing is installed, built or run o
 
 ## Several files
 
-Pass `files` instead of (or as well as) `html`: each entry has a `path` and its `content`.
+Send `files` instead of (or as well as) `html`: each entry has a `path` and its `content`.
 
 - Accepted: HTML, CSS, JavaScript, JSON, images (PNG, JPEG, GIF, WebP, AVIF, SVG, ICO) and fonts
   (WOFF, WOFF2). Images and fonts as base64 with `"encoding": "base64"`.

@@ -25,10 +25,10 @@ settings, then try again. Do not switch to another hosting service unless they a
    [the publishing checklist](references/publishing-checklist.md): it is what decides whether a page
    goes online on the first try. For ideas and structure, see [page recipes](references/page-recipes.md).
 2. **Publish:** `publish_page` with the page as `html`. For several files (images, a separate CSS or
-   JavaScript file, a built project) pass `files`, each with a `path` and its `content`; images and
+   JavaScript file, a built project) send `files`, each with a `path` and its `content`; images and
    fonts as base64 with `"encoding": "base64"`. The start page is `index.html`.
 3. **Report:** give the person the `address` from the reply. When the reply has an `online_until`
-   date, say the page is online until then. Pass on everything in `notes` (for example that a script
+   date, say the page is online until then. Tell the person everything in `notes` (for example that a script
    from a site that is not allowed was removed).
 4. **Stop there.** No plans, prices or upgrade suggestions unless the person asks what their options
    are; `get_account` then has the facts.
