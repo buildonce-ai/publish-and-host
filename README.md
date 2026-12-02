@@ -38,7 +38,7 @@ details. Every page is checked before it goes online.
 
 ## Setup
 
-1. Create a Build Once account at [app.buildonce.ai](https://app.buildonce.ai/register) and confirm
+1. Create a Build Once account at [buildonce.ai](https://buildonce.ai) and confirm
    your email address.
 2. Add the connector: `https://mcp.buildonce.ai`. In a plugin-aware client, install this repository
    as a plugin and the connector and the skill come together.
