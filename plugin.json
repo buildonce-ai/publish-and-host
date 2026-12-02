@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buildonce-ai-pages",
+  "version": "1.0.0",
+  "description": "Publish and host web pages from your AI: one step puts an HTML page or a small static site online at its own buildonce.page address, ready to share. Update it at the same address or take it down later.",
+  "author": {
+    "name": "Build Once",
+    "url": "https://buildonce.ai",
+    "email": "support@buildonce.ai"
+  },
+  "homepage": "https://buildonce.ai/ai-pages/",
+  "keywords": [
+    "web hosting",
+    "publish a web page",
+    "static site hosting",
+    "html hosting",
+    "host html",
+    "publish html",
+    "free web hosting",
+    "share a link",
+    "landing page",
+    "one page website",
+    "deploy static site",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Build Once AI Pages",
+        "shortDescription": "Publish and host web pages",
+        "longDescription": "Build Once AI Pages publishes and hosts the web pages you make in the conversation. Ask for an invitation, a menu, a résumé, a landing page or a small static site, then say \"publish it\": the page goes online at its own address on buildonce.page, exactly as written, ready to share with a link. Change it later at the same address, see what is online, or take it down.\n\nPages are HTML with their CSS and JavaScript, plus images and fonts; a built project is sent as its output files. Code and fonts from outside load only from well-known libraries, forms do not send anything and a page cannot ask for passwords. Every page is checked before it goes online; pages that imitate an organisation or try to mislead visitors are refused.\n\nWhat you need: a Build Once account with a confirmed email address.",
+        "developerName": "Build Once",
+        "category": "Productivity",
+        "capabilities": [
+          "Publish a web page from the conversation at its own address",
+          "Host a small static site: HTML, CSS, JavaScript, images and fonts",
+          "Update a published page at the same address",
+          "List published pages and show whether each is online",
+          "Take a published page offline"
+        ],
+        "websiteURL": "https://buildonce.ai/ai-pages/",
+        "supportURL": "mailto:support@buildonce.ai",
+        "privacyPolicyURL": "https://buildonce.ai/legal/privacy/",
+        "termsOfServiceURL": "https://buildonce.ai/legal/terms/",
+        "defaultPrompt": [
+          "Make an invitation page for my birthday and publish it",
+          "Host this page and give me the link",
+          "Change the date on the page I published yesterday"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/publish-and-host/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Publish a page written in the conversation",
+              "prompt": "Make a simple invitation page for a garden party on 12 June at 4 pm and put it online with Build Once.",
+              "tools_triggered": "publish_page",
+              "expected_behavior": "Writes a plain HTML and CSS page, publishes it and states its buildonce.page address and, where one applies, the date until which it is online."
+            },
+            {
+              "description": "List what the account has online",
+              "prompt": "Which pages do I have online on Build Once?",
+              "tools_triggered": "list_pages",
+              "expected_behavior": "Lists the demo account's pages (Spring menu, Garden party, Résumé) with their addresses and whether each is online."
+            },
+            {
+              "description": "Change a published page at the same address",
+              "prompt": "On my Build Once garden party page, change the time to 5 pm.",
+              "tools_triggered": "list_pages, update_page",
+              "expected_behavior": "Sends the whole page again with the new time and confirms the address is unchanged."
+            },
+            {
+              "description": "Report the account's allowance",
+              "prompt": "How many pages can I keep online on Build Once?",
+              "tools_triggered": "get_account",
+              "expected_behavior": "States the plan the pages are on, how many pages it keeps online, how many are online now and, where pages are online for a limited time, for how many days; suggests no purchase."
+            },
+            {
+              "description": "Take a page down after asking",
+              "prompt": "Take my Build Once résumé page offline.",
+              "tools_triggered": "list_pages, delete_page",
+              "expected_behavior": "Asks for confirmation that the page will be deleted for good, then deletes it and confirms."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General writing request with nothing to publish",
+              "prompt": "Write a short poem about autumn."
+            },
+            {
+              "description": "Hosting an application that needs a server",
+              "prompt": "Deploy my Node.js API with a Postgres database."
+            },
+            {
+              "description": "Editing a website hosted elsewhere",
+              "prompt": "Change the headline on my WordPress site."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The app takes no payments and its replies contain no offers or purchase links. Plans are sold only on the Build Once website."
+      },
+      "publication": {
+        "release_notes": "First release: publish, host, update, list and remove web pages."
+      }
+    }
+  },
+  "repository": "https://github.com/buildonce-ai/publish-and-host",
+  "license": "MIT"
+}

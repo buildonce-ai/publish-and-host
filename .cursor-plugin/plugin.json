@@ -1,0 +1,40 @@
+{
+  "name": "buildonce-ai-pages",
+  "displayName": "Build Once AI Pages",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Publish and host the web pages your agent writes: an HTML page or a built static site goes online at its own buildonce.page address in one step, and can be updated at the same address.",
+  "author": {
+    "name": "Build Once",
+    "email": "support@buildonce.ai"
+  },
+  "homepage": "https://buildonce.ai/ai-pages/",
+  "repository": "https://github.com/buildonce-ai/publish-and-host",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "web hosting",
+    "publish a web page",
+    "static site hosting",
+    "html hosting",
+    "host html",
+    "publish html",
+    "free web hosting",
+    "share a link",
+    "landing page",
+    "one page website",
+    "deploy static site",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "hosting",
+    "publishing",
+    "static sites",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

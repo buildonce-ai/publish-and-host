@@ -1,0 +1,38 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "buildonce-ai-pages",
+  "description": "Publish and host web pages from your AI.",
+  "owner": {
+    "name": "Build Once",
+    "url": "https://buildonce.ai"
+  },
+  "plugins": [
+    {
+      "name": "buildonce-ai-pages",
+      "displayName": "Build Once AI Pages",
+      "description": "Publish and host web pages from your AI: one step puts an HTML page or a small static site online at its own buildonce.page address, ready to share. Update it at the same address or take it down later.",
+      "source": "./",
+      "category": "productivity",
+      "keywords": [
+        "web hosting",
+        "publish a web page",
+        "static site hosting",
+        "html hosting",
+        "host html",
+        "publish html",
+        "free web hosting",
+        "share a link",
+        "landing page",
+        "one page website",
+        "deploy static site",
+        "mcp"
+      ],
+      "tags": [
+        "hosting",
+        "publishing",
+        "web pages",
+        "static sites"
+      ]
+    }
+  ]
+}

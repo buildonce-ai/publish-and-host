@@ -1,0 +1,33 @@
+{
+  "name": "buildonce-ai-pages",
+  "displayName": "Build Once AI Pages",
+  "description": "Publish and host web pages from your AI: one step puts an HTML page or a small static site online at its own buildonce.page address, ready to share. Update it at the same address or take it down later.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Build Once",
+    "url": "https://buildonce.ai"
+  },
+  "homepage": "https://buildonce.ai/ai-pages/",
+  "repository": "https://github.com/buildonce-ai/publish-and-host",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicy": "https://buildonce.ai/legal/privacy/",
+  "termsOfServiceUrl": "https://buildonce.ai/legal/terms/",
+  "supportUrl": "https://buildonce.ai/ai-pages/",
+  "documentationUrl": "https://buildonce.ai/ai-pages/",
+  "keywords": [
+    "web hosting",
+    "publish a web page",
+    "static site hosting",
+    "html hosting",
+    "host html",
+    "publish html",
+    "free web hosting",
+    "share a link",
+    "landing page",
+    "one page website",
+    "deploy static site",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
