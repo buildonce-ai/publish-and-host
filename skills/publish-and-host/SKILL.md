@@ -61,7 +61,7 @@ The reply says why and what to change. Typical reasons and the fix:
 | Project source (`package.json`, `.jsx`, `.ts`, `.vue`) | Build it and send the built files, or rewrite it as one HTML file. |
 | Too large | Compress or shrink images, drop unused files. |
 | Link to a blocked address (a link shortener) | Use the real address. |
-| The content itself: imitates an organisation or person, asks for passwords or payment details, misleads visitors | Explain it to the person in your own words. Do not resend the same content reworded. |
+| The content itself: imitates an organisation or person, asks visitors to sign in or pay, misleads visitors | Explain it to the person in your own words. Do not resend the same content reworded. |
 
 Build Once checks every page before it goes online and takes down pages that are reported and found
 to break its rules. Never publish a page that pretends to be another organisation or person,
