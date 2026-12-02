@@ -39,7 +39,7 @@
           "Take a published page offline"
         ],
         "websiteURL": "https://buildonce.ai/ai-pages/",
-        "supportURL": "mailto:support@buildonce.ai",
+        "supportURL": "https://buildonce.ai/docs/troubleshooting/",
         "privacyPolicyURL": "https://buildonce.ai/legal/privacy/",
         "termsOfServiceURL": "https://buildonce.ai/legal/terms/",
         "defaultPrompt": [
