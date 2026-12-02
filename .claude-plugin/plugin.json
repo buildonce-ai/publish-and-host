@@ -13,8 +13,8 @@
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicy": "https://buildonce.ai/legal/privacy/",
   "termsOfServiceUrl": "https://buildonce.ai/legal/terms/",
-  "supportUrl": "https://buildonce.ai/ai-pages/",
-  "documentationUrl": "https://buildonce.ai/ai-pages/",
+  "supportUrl": "https://buildonce.ai/docs/troubleshooting/",
+  "documentationUrl": "https://buildonce.ai/docs/ai-pages/",
   "keywords": [
     "web hosting",
     "publish a web page",

@@ -64,6 +64,7 @@ details. Every page is checked before it goes online.
 ## Links
 
 - [Build Once AI Pages](https://buildonce.ai/ai-pages/)
+- [Documentation](https://buildonce.ai/docs/ai-pages/): setup for each assistant, the tools, what a page can contain
 - [Privacy policy](https://buildonce.ai/legal/privacy/) · [Terms](https://buildonce.ai/legal/terms/) · [Acceptable use](https://buildonce.ai/legal/acceptable-use/)
 - Support: support@buildonce.ai
 
