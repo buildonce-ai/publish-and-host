@@ -10,7 +10,6 @@
   "homepage": "https://buildonce.ai/ai-pages/",
   "repository": "https://github.com/buildonce-ai/publish-and-host",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "privacyPolicy": "https://buildonce.ai/legal/privacy/",
   "termsOfServiceUrl": "https://buildonce.ai/legal/terms/",
   "supportUrl": "https://buildonce.ai/docs/troubleshooting/",

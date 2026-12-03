@@ -13,7 +13,7 @@
   "homepage": "https://buildonce.ai/ai-pages/",
   "repository": "https://github.com/buildonce-ai/publish-and-host",
   "license": "MIT",
-  "logo": "assets/icon.png",
+  "logo": "https://buildonce.ai/icon-512.png",
   "keywords": [
     "web hosting",
     "publish a web page",
