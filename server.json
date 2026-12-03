@@ -3,7 +3,7 @@
   "name": "ai.buildonce/ai-pages",
   "title": "Build Once AI Pages",
   "description": "Publish and host web pages: an HTML page goes online at its own address in one step.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://buildonce.ai/ai-pages/",
   "icons": [
     {

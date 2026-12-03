@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "buildonce",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Publish and host web pages from your AI: one step puts an HTML page or a small static site online at its own buildonce.page address, ready to share. Update it at the same address or take it down later.",
   "author": {
     "name": "Build Once",
